@@ -1,0 +1,19 @@
+.light{
+    background-color: #d8a4a4c2;
+    color: #c51a1a;
+}
+
+.light p{
+    color: rgb(99, 3, 38);
+}
+.dark{
+    background-color: #111;
+    color: white;
+}
+
+.dark h2{
+    color: #ff0057;
+}
+.natural{
+    background-color: lightgrey;
+}
